@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meteor Defense G0097</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <header>
+            <div>
+                <h1>☄ METEOR DEFENSE</h1>
+                <p>G0097 | STRATEGY GAME</p>
+            </div>
+            <button id="restartBtn">RESTART ↻</button>
+        </header>
+
+        <section class="hud">
+            <div>LEVEL<strong id="level">1</strong></div>
+            <div>SCORE<strong id="score">0</strong></div>
+            <div>TIME<strong id="timer">0</strong></div>
+            <div>ENERGY<strong id="energy">100</strong></div>
+            <div>LIVES<strong id="lives">3</strong></div>
+        </section>
+
+        <section class="info">
+            <h2 id="levelTitle">LEVEL 1 - TRAINING ZONE</h2>
+            <p id="instructions">Observe meteor trajectories and place defense turrets.</p>
+        </section>
+
+        <div class="game-area">
+            <canvas id="gameCanvas" width="1000" height="560"></canvas>
+
+            <div id="overlay" class="overlay">
+                <div class="message">
+                    <h2 id="overlayTitle">METEOR DEFENSE</h2>
+                    <p id="overlayMessage">Protect the city from incoming meteors!</p>
+                    <button id="startBtn">START GAME</button>
+                </div>
+            </div>
+        </div>
+
+        <section class="controls">
+            <div>
+                <h3>GAME CONTROLS</h3>
+                <p>Mouse Click - Place Defense Turret</p>
+                <p>25 Energy - One Turret</p>
+                <p>Turrets Automatically Attack Meteors</p>
+            </div>
+            <div>
+                <h3>LEVEL 2 OBJECTIVE</h3>
+                <p>Activate environmental switches.</p>
+                <p>Use limited energy carefully.</p>
+                <p>Protect the city from all meteors.</p>
+            </div>
+        </section>
+
+        <footer>G0097 | METEOR DEFENSE | HTML5 CANVAS GAME</footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
